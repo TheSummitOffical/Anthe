@@ -1,1 +1,1 @@
-{"name":"Anthe Ubuntu","image":"mcr.microsoft.com/devcontainers/base:ubuntu-24.04","remoteUser":"vscode","postCreateCommand":"sudo apt-get update && sudo apt-get install -y git-lfs && git lfs install"}
+{"name":"Anthe Ubuntu","image":"mcr.microsoft.com/devcontainers/base:ubuntu-24.04","remoteUser":"vscode","features":{"ghcr.io/devcontainers/features/sshd:1":{"version":"latest"}},"postCreateCommand":"sudo apt-get update && sudo apt-get install -y git-lfs && git lfs install"}
